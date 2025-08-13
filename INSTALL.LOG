@@ -1,0 +1,598 @@
+***  Installation Started 08/11/2025 9:30  ***
+Title: SpellForce Installation
+Source: E:\SpellForce-Setup.exe | 01-18-2005 | 19:38:40 | 731136000
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+Made Dir: D:\Games\SpellForce
+File Copy: D:\Games\SpellForce\UNWISE.EXE | 07-19-2002 | 09:50:16 | | 153088 | 5be5019b
+File Copy: D:\Games\SpellForce\UNWISE.INI | 07-19-2002 | 09:50:50 | | 6836 | a7d9a74a
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce
+RegDB Name: DisplayName
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\UNWISE.EXE D:\Games\SpellForce\INSTALL.LOG
+RegDB Name: UninstallString
+RegDB Root: 2
+File Copy: D:\Games\SpellForce\gamespy.ico | 08-02-2000 | 23:32:12 | | 1078 | dbf1ef62
+File Copy: D:\Games\SpellForce\binkw32.dll | 03-08-2004 | 21:40:20 | 1.5.21.0 | 350720 | 94c2e9c3
+File Copy: D:\Games\SpellForce\dbghelp.dll | 03-08-2004 | 21:40:22 | 6.1.17.2 | 764928 | 2ac9c664
+File Copy: D:\Games\SpellForce\Mss32.dll | 03-08-2004 | 21:40:22 | 3.0.0.0 | 349696 | 6c5812e3
+Made Dir: D:\Games\SpellForce\data
+File Copy: D:\Games\SpellForce\data\GameData.cff | 01-12-2005 | 21:24:40 | | 66859922 | 7b12aad2
+Made Dir: D:\Games\SpellForce\map
+Made Dir: D:\Games\SpellForce\map\campaign
+File Copy: D:\Games\SpellForce\map\campaign\000_Greyfell.map | 01-12-2005 | 21:24:40 | | 239472 | 17df9f1e
+File Copy: D:\Games\SpellForce\map\campaign\001_liannon.map | 01-12-2005 | 21:24:40 | | 111365 | 340f67eb
+File Copy: D:\Games\SpellForce\map\campaign\002_eloni.map | 01-12-2005 | 21:24:40 | | 282322 | fe135444
+File Copy: D:\Games\SpellForce\map\campaign\003_leafshade.map | 01-12-2005 | 21:24:40 | | 289752 | d7993e73
+File Copy: D:\Games\SpellForce\map\campaign\004_the_shiel.map | 01-12-2005 | 21:24:40 | | 319666 | 312b6304
+File Copy: D:\Games\SpellForce\map\campaign\005_wildland_pass.map | 01-12-2005 | 21:24:40 | | 213341 | c6d2f124
+File Copy: D:\Games\SpellForce\map\campaign\006_icegate_marsh.map | 01-12-2005 | 21:24:40 | | 363403 | 115b3041
+File Copy: D:\Games\SpellForce\map\campaign\007_northern_windwalls.map | 01-12-2005 | 21:24:40 | | 396592 | 4e147cb5
+File Copy: D:\Games\SpellForce\map\campaign\008NP_stoneblade_mountain.map | 01-12-2005 | 21:24:40 | | 376541 | 196e000a
+File Copy: D:\Games\SpellForce\map\campaign\008_southern_windwalls.map | 01-12-2005 | 21:24:40 | | 453853 | e987bcec
+File Copy: D:\Games\SpellForce\map\campaign\009_greydusk_vale.map | 01-12-2005 | 21:24:40 | | 333481 | f7ff618b
+File Copy: D:\Games\SpellForce\map\campaign\012_howling_mounds.map | 01-12-2005 | 21:24:40 | | 211647 | 98ec8d29
+File Copy: D:\Games\SpellForce\map\campaign\013_whisper.map | 01-12-2005 | 21:24:40 | | 341215 | a9f0d137
+File Copy: D:\Games\SpellForce\map\campaign\014_the_godwall.map | 01-12-2005 | 21:24:40 | | 482267 | 492e26e3
+File Copy: D:\Games\SpellForce\map\campaign\016_mulandir.map | 01-12-2005 | 21:24:40 | | 342987 | 6dcc9135
+File Copy: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 01-12-2005 | 21:24:40 | | 347581 | 16b8dad7
+File Copy: D:\Games\SpellForce\map\campaign\019_the_rift.map | 03-08-2004 | 21:40:14 | | 254762 | 44615827
+File Copy: D:\Games\SpellForce\map\campaign\021_southern_godmark.map | 01-12-2005 | 21:24:40 | | 427129 | 20545974
+File Copy: D:\Games\SpellForce\map\campaign\023_nightwhisper_dale.map | 01-12-2005 | 21:24:40 | | 259920 | 2b22ef0a
+File Copy: D:\Games\SpellForce\map\campaign\025_breathing_forest.map | 01-12-2005 | 21:24:40 | | 467454 | 66b21408
+File Copy: D:\Games\SpellForce\map\campaign\027_sharrowdale.map | 01-12-2005 | 21:24:40 | | 345365 | e2352d9d
+File Copy: D:\Games\SpellForce\map\campaign\tutorial.map | 03-08-2004 | 21:40:16 | | 266977 | 6308da0a
+Made Dir: D:\Games\SpellForce\map\lan
+File Copy: D:\Games\SpellForce\map\lan\Ashvale.map | 03-08-2004 | 21:40:16 | | 348789 | 8e27684e
+File Copy: D:\Games\SpellForce\map\lan\Circle_Of_Fate.map | 03-08-2004 | 21:40:16 | | 404336 | a7932425
+File Copy: D:\Games\SpellForce\map\lan\Dunhan_Glades.map | 03-08-2004 | 21:40:16 | | 368808 | 314c7218
+File Copy: D:\Games\SpellForce\map\lan\Glitter_Pass.map | 03-08-2004 | 21:40:16 | | 459037 | 7c9a9717
+File Copy: D:\Games\SpellForce\map\lan\High_Frontier.map | 03-08-2004 | 21:40:16 | | 155965 | 20498b8d
+File Copy: D:\Games\SpellForce\map\lan\Iron_Fields.map | 03-08-2004 | 21:40:18 | | 370585 | 259afa54
+File Copy: D:\Games\SpellForce\map\lan\The_Green_Sea.map | 03-08-2004 | 21:40:18 | | 464028 | 5942cca9
+File Copy: D:\Games\SpellForce\map\lan\The_Pit.map | 03-08-2004 | 21:40:18 | | 410192 | f10736ef
+File Copy: D:\Games\SpellForce\map\lan\Whisperling_Swamps.map | 03-08-2004 | 21:40:18 | | 289892 | 2d15e1a8
+File Copy: D:\Games\SpellForce\map\lan\Winddancer_Hills.map | 03-08-2004 | 21:40:18 | | 460371 | 457c04fd
+File Copy: D:\Games\SpellForce\map\lan\Winterlight_Peak.map | 03-08-2004 | 21:40:18 | | 466175 | 6bd6bf1a
+File Copy: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 01-12-2005 | 21:24:40 | | 476667 | d59a626d
+Made Dir: D:\Games\SpellForce\miles
+File Copy: D:\Games\SpellForce\miles\Mssa3d.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 83456 | 6c0abc4c
+File Copy: D:\Games\SpellForce\miles\mssds3d.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 70656 | a134de04
+File Copy: D:\Games\SpellForce\miles\mssdsp.flt | 03-08-2004 | 21:40:20 | 3.0.0.0 | 93696 | c88f11bb
+File Copy: D:\Games\SpellForce\miles\mssdx7.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 80896 | e173609
+File Copy: D:\Games\SpellForce\miles\Msseax.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 103424 | be7c43f7
+File Copy: D:\Games\SpellForce\miles\mssmp3.asi | 03-08-2004 | 21:40:20 | 3.0.0.0 | 125952 | 48b4e4d5
+File Copy: D:\Games\SpellForce\miles\msssoft.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 67072 | ff5f14f8
+File Copy: D:\Games\SpellForce\miles\mssvoice.asi | 03-08-2004 | 21:40:20 | 3.0.0.0 | 197120 | 53ebe0e8
+Made Dir: D:\Games\SpellForce\pak
+File Copy: D:\Games\SpellForce\pak\sf0.pak | 03-08-2004 | 21:44:10 | | 117358592 | 3aa264d8
+Die Installation wurde abgebrochen!
+
+User Rights: Admin
+***  Installation Started 08/11/2025 9:37  ***
+Title: SpellForce Installation
+Source: C:\Users\Admin\Desktop\Neuer Ordner\SpellForce-Setup.exe | 01-18-2005 | 19:38:40 | 731136000
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\UNWISE.EXE | 07-19-2002 | 09:50:16 | | 153088 | 5be5019b
+File Overwrite: D:\Games\SpellForce\UNWISE.INI | 07-19-2002 | 09:50:50 | | 6836 | a7d9a74a
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce
+RegDB Name: DisplayName
+RegDB Root: 2
+RegDB Old: SpellForce
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\UNWISE.EXE D:\Games\SpellForce\INSTALL.LOG
+RegDB Name: UninstallString
+RegDB Root: 2
+RegDB Old: D:\Games\SpellForce\UNWISE.EXE D:\Games\SpellForce\INSTALL.LOG
+File Overwrite: D:\Games\SpellForce\gamespy.ico | 08-02-2000 | 23:32:12 | | 1078 | dbf1ef62
+File Overwrite: D:\Games\SpellForce\binkw32.dll | 03-08-2004 | 21:40:20 | 1.5.21.0 | 350720 | 94c2e9c3
+File Overwrite: D:\Games\SpellForce\dbghelp.dll | 03-08-2004 | 21:40:22 | 6.1.17.2 | 764928 | 2ac9c664
+File Overwrite: D:\Games\SpellForce\Mss32.dll | 03-08-2004 | 21:40:22 | 3.0.0.0 | 349696 | 6c5812e3
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 01-12-2005 | 21:24:40 | | 66859922 | 7b12aad2
+File Overwrite: D:\Games\SpellForce\map\campaign\000_Greyfell.map | 01-12-2005 | 21:24:40 | | 239472 | 17df9f1e
+File Overwrite: D:\Games\SpellForce\map\campaign\001_liannon.map | 01-12-2005 | 21:24:40 | | 111365 | 340f67eb
+File Overwrite: D:\Games\SpellForce\map\campaign\002_eloni.map | 01-12-2005 | 21:24:40 | | 282322 | fe135444
+File Overwrite: D:\Games\SpellForce\map\campaign\003_leafshade.map | 01-12-2005 | 21:24:40 | | 289752 | d7993e73
+File Overwrite: D:\Games\SpellForce\map\campaign\004_the_shiel.map | 01-12-2005 | 21:24:40 | | 319666 | 312b6304
+File Overwrite: D:\Games\SpellForce\map\campaign\005_wildland_pass.map | 01-12-2005 | 21:24:40 | | 213341 | c6d2f124
+File Overwrite: D:\Games\SpellForce\map\campaign\006_icegate_marsh.map | 01-12-2005 | 21:24:40 | | 363403 | 115b3041
+File Overwrite: D:\Games\SpellForce\map\campaign\007_northern_windwalls.map | 01-12-2005 | 21:24:40 | | 396592 | 4e147cb5
+File Overwrite: D:\Games\SpellForce\map\campaign\008NP_stoneblade_mountain.map | 01-12-2005 | 21:24:40 | | 376541 | 196e000a
+File Overwrite: D:\Games\SpellForce\map\campaign\008_southern_windwalls.map | 01-12-2005 | 21:24:40 | | 453853 | e987bcec
+File Overwrite: D:\Games\SpellForce\map\campaign\009_greydusk_vale.map | 01-12-2005 | 21:24:40 | | 333481 | f7ff618b
+File Overwrite: D:\Games\SpellForce\map\campaign\012_howling_mounds.map | 01-12-2005 | 21:24:40 | | 211647 | 98ec8d29
+File Overwrite: D:\Games\SpellForce\map\campaign\013_whisper.map | 01-12-2005 | 21:24:40 | | 341215 | a9f0d137
+File Overwrite: D:\Games\SpellForce\map\campaign\014_the_godwall.map | 01-12-2005 | 21:24:40 | | 482267 | 492e26e3
+File Overwrite: D:\Games\SpellForce\map\campaign\016_mulandir.map | 01-12-2005 | 21:24:40 | | 342987 | 6dcc9135
+File Overwrite: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 01-12-2005 | 21:24:40 | | 347581 | 16b8dad7
+File Overwrite: D:\Games\SpellForce\map\campaign\019_the_rift.map | 03-08-2004 | 21:40:14 | | 254762 | 44615827
+File Overwrite: D:\Games\SpellForce\map\campaign\021_southern_godmark.map | 01-12-2005 | 21:24:40 | | 427129 | 20545974
+File Overwrite: D:\Games\SpellForce\map\campaign\023_nightwhisper_dale.map | 01-12-2005 | 21:24:40 | | 259920 | 2b22ef0a
+File Overwrite: D:\Games\SpellForce\map\campaign\025_breathing_forest.map | 01-12-2005 | 21:24:40 | | 467454 | 66b21408
+File Overwrite: D:\Games\SpellForce\map\campaign\027_sharrowdale.map | 01-12-2005 | 21:24:40 | | 345365 | e2352d9d
+File Overwrite: D:\Games\SpellForce\map\campaign\tutorial.map | 03-08-2004 | 21:40:16 | | 266977 | 6308da0a
+File Overwrite: D:\Games\SpellForce\map\lan\Ashvale.map | 03-08-2004 | 21:40:16 | | 348789 | 8e27684e
+File Overwrite: D:\Games\SpellForce\map\lan\Circle_Of_Fate.map | 03-08-2004 | 21:40:16 | | 404336 | a7932425
+File Overwrite: D:\Games\SpellForce\map\lan\Dunhan_Glades.map | 03-08-2004 | 21:40:16 | | 368808 | 314c7218
+File Overwrite: D:\Games\SpellForce\map\lan\Glitter_Pass.map | 03-08-2004 | 21:40:16 | | 459037 | 7c9a9717
+File Overwrite: D:\Games\SpellForce\map\lan\High_Frontier.map | 03-08-2004 | 21:40:16 | | 155965 | 20498b8d
+File Overwrite: D:\Games\SpellForce\map\lan\Iron_Fields.map | 03-08-2004 | 21:40:18 | | 370585 | 259afa54
+File Overwrite: D:\Games\SpellForce\map\lan\The_Green_Sea.map | 03-08-2004 | 21:40:18 | | 464028 | 5942cca9
+File Overwrite: D:\Games\SpellForce\map\lan\The_Pit.map | 03-08-2004 | 21:40:18 | | 410192 | f10736ef
+File Overwrite: D:\Games\SpellForce\map\lan\Whisperling_Swamps.map | 03-08-2004 | 21:40:18 | | 289892 | 2d15e1a8
+File Overwrite: D:\Games\SpellForce\map\lan\Winddancer_Hills.map | 03-08-2004 | 21:40:18 | | 460371 | 457c04fd
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak.map | 03-08-2004 | 21:40:18 | | 466175 | 6bd6bf1a
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 01-12-2005 | 21:24:40 | | 476667 | d59a626d
+File Overwrite: D:\Games\SpellForce\miles\Mssa3d.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 83456 | 6c0abc4c
+File Overwrite: D:\Games\SpellForce\miles\mssds3d.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 70656 | a134de04
+File Overwrite: D:\Games\SpellForce\miles\mssdsp.flt | 03-08-2004 | 21:40:20 | 3.0.0.0 | 93696 | c88f11bb
+File Overwrite: D:\Games\SpellForce\miles\mssdx7.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 80896 | e173609
+File Overwrite: D:\Games\SpellForce\miles\Msseax.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 103424 | be7c43f7
+File Overwrite: D:\Games\SpellForce\miles\mssmp3.asi | 03-08-2004 | 21:40:20 | 3.0.0.0 | 125952 | 48b4e4d5
+File Overwrite: D:\Games\SpellForce\miles\msssoft.m3d | 03-08-2004 | 21:40:20 | 3.0.0.0 | 67072 | ff5f14f8
+File Overwrite: D:\Games\SpellForce\miles\mssvoice.asi | 03-08-2004 | 21:40:20 | 3.0.0.0 | 197120 | 53ebe0e8
+File Overwrite: D:\Games\SpellForce\pak\sf0.pak | 03-08-2004 | 21:44:10 | | 117358592 | 3aa264d8
+File Copy: D:\Games\SpellForce\pak\sf1.pak | 03-08-2004 | 21:48:52 | | 674893824 | e7fe016c
+File Copy: D:\Games\SpellForce\pak\sf10.pak | 03-08-2004 | 22:43:26 | | 382582784 | 7738b826
+File Copy: D:\Games\SpellForce\pak\sf11.pak | 03-08-2004 | 12:14:24 | | 12349440 | 1d8bd147
+File Copy: D:\Games\SpellForce\pak\sf12.pak | 03-08-2004 | 12:14:26 | | 5275648 | 7d3ec68b
+File Copy: D:\Games\SpellForce\pak\sf13.pak | 03-08-2004 | 12:14:26 | | 81920 | 53d7163c
+File Copy: D:\Games\SpellForce\pak\sf2.pak | 03-08-2004 | 21:51:10 | | 80605184 | 74687cc3
+File Copy: D:\Games\SpellForce\pak\sf3.pak | 03-08-2004 | 21:56:22 | | 120922112 | 18283499
+File Copy: D:\Games\SpellForce\pak\sf34.pak | 01-12-2005 | 21:24:32 | | 26640384 | 33e0b4b3
+File Copy: D:\Games\SpellForce\pak\sf35.pak | 01-12-2005 | 21:24:44 | | 68771840 | 257de1b4
+File Copy: D:\Games\SpellForce\pak\sf4.pak | 03-08-2004 | 21:52:36 | | 73965568 | 6af5ea1f
+File Copy: D:\Games\SpellForce\pak\sf5.pak | 03-08-2004 | 21:53:56 | | 48746496 | 20a83995
+File Copy: D:\Games\SpellForce\pak\sf6.pak | 03-08-2004 | 21:54:00 | | 1150976 | 7944f8ac
+File Copy: D:\Games\SpellForce\pak\sf7.pak | 03-08-2004 | 21:58:38 | | 12349440 | 2dfd0dcd
+File Copy: D:\Games\SpellForce\pak\sf8.pak | 03-08-2004 | 21:55:32 | | 91066368 | 1a780445
+File Copy: D:\Games\SpellForce\pak\sf9.pak | 03-08-2004 | 21:55:34 | | 278528 | 886a5b2e
+Made Dir: D:\Games\SpellForce\videos
+File Copy: D:\Games\SpellForce\ar.exe
+File Copy: D:\Games\SpellForce\ar2.exe
+File Copy: D:\Games\SpellForce\spellforce.exe
+File Copy: D:\Games\SpellForce\videos\credits.bik
+File Copy: D:\Games\SpellForce\videos\extro.bik
+File Copy: D:\Games\SpellForce\videos\intro.bik
+File Copy: D:\Games\SpellForce\videos\prelude_0.bik
+File Copy: D:\Games\SpellForce\videos\prelude_1.bik
+File Copy: D:\Games\SpellForce\videos\prelude_2.bik
+File Copy: D:\Games\SpellForce\videos\prelude_3.bik
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\SpellForce deinstallieren.lnk
+Link Info: D:\Games\SpellForce\UNWISE.EXE | D:\Games\SpellForce |  | 0 | 1 | 0 | D:\Games\SpellForce\INSTALL.LOG
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\SpellForce - The Order of Dawn spielen.lnk
+Link Info: D:\Games\SpellForce\spellforce.exe | D:\Games\SpellForce |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\Desktop\SpellForce - The Order of Dawn.lnk
+Link Info: D:\Games\SpellForce\spellforce.exe | D:\Games\SpellForce |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\SpellForce Homepage.lnk
+Link Info:  |  |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\SpellForce registrieren.lnk
+Link Info:  |  |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\SpellForce Forum.lnk
+Link Info:  |  |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\JoWooD Homepage.lnk
+Link Info:  |  |  | 0 | 1 | 0 | 
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\Spellforce Online spielen mit GameSpy Arcade.lnk
+Link Info:  |  | D:\Games\SpellForce\gamespy.ico | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: JoWooD Productions Software AG
+RegDB Name: Publisher
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: http://www.jowood.com
+RegDB Name: URLInfoAbout
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\SpellForce.exe
+RegDB Name: DisplayIcon
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce
+RegDB Name: Path
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\SpellForce.exe
+RegDB Name: Exe
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 1
+RegDB Name: Version
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\SpellForce.exe
+RegDB Name: RunCmd
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 3
+RegDB Name: Installstatus
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.52
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: D:\Games\SpellForce\unwise.exe D:\Games\SpellForce\install.log
+RegDB Name: UninstallString
+RegDB Root: 2
+RegDB Old: D:\Games\SpellForce\UNWISE.EXE D:\Games\SpellForce\INSTALL.LOG
+File Tree: D:\Games\SpellForce\*.des
+File Tree: D:\Games\SpellForce\*.lua
+RegDB Tree: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Root: 2
+User Rights: Admin
+***  Installation Started 08/11/2025 12:21  ***
+Title: SpellForce Update v1.02 Installation
+Source: C:\Users\Admin\Downloads\spellforce_patch_v102.exe | 08-11-2025 | 12:21:36 | 20046830
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\ar.exe | 11-27-2003 | 11:51:36 | | 3239936 | 2f5077a
+File Overwrite: D:\Games\SpellForce\SpellForce.exe | 11-27-2003 | 16:08:58 | | 3838089 | 2d3294ea
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 11-27-2003 | 16:10:22 | | 34262324 | 6fb16f42
+File Overwrite: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 11-27-2003 | 16:10:22 | | 347291 | 14025e0d
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 11-27-2003 | 16:10:22 | | 476667 | d59a626d
+File Overwrite: D:\Games\SpellForce\pak\sf11.pak | 11-27-2003 | 16:10:18 | | 1564672 | 2fd41dc
+File Overwrite: D:\Games\SpellForce\pak\sf12.pak | 11-27-2003 | 16:10:24 | | 1552384 | 92eb5a25
+File Copy: D:\Games\SpellForce\Changesv102.rtf | 11-26-2003 | 21:40:46 | | 9620 | a5cc8a1d
+File Copy: D:\Games\SpellForce\ReadMeV102.rtf | 11-26-2003 | 21:41:00 | | 23929 | d5968588
+File Overwrite: D:\Games\SpellForce\pak\sf13.pak | 11-27-2003 | 16:10:24 | | 81920 | 9e56fce9
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\ReadMe v1.02.lnk
+Link Info: D:\Games\SpellForce\ReadMeV102.rtf |  |  | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.02
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Old: SpellForce v1.52
+File Tree: D:\Games\SpellForce\*.txt
+User Rights: Admin
+***  Installation Started 08/11/2025 12:22  ***
+Title: SpellForce Update v1.03 Installation
+Source: C:\Users\Admin\Downloads\SpellForce_Patch_v103.exe | 08-11-2025 | 12:21:38 | 20728253
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\ar.exe | 11-27-2003 | 11:51:36 | | 3239936 | 2f5077a
+File Overwrite: D:\Games\SpellForce\SpellForce.exe | 12-04-2003 | 15:02:12 | | 3523584 | 7b6f0a01
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 12-02-2003 | 17:14:26 | | 34302664 | 650cba14
+File Overwrite: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 12-04-2003 | 15:04:44 | | 347291 | 14025e0d
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 12-04-2003 | 15:04:44 | | 476667 | d59a626d
+File Overwrite: D:\Games\SpellForce\pak\sf11.pak | 12-04-2003 | 15:04:44 | | 12009472 | 4ea69849
+File Overwrite: D:\Games\SpellForce\pak\sf12.pak | 12-04-2003 | 15:04:44 | | 1552384 | f201030d
+File Copy: D:\Games\SpellForce\Changesv103.rtf | 12-02-2003 | 16:30:58 | | 20068 | 160f76d4
+File Copy: D:\Games\SpellForce\ReadMeV103.rtf | 12-02-2003 | 16:31:10 | | 34527 | 6330380
+File Overwrite: D:\Games\SpellForce\pak\sf13.pak | 12-04-2003 | 15:04:44 | | 81920 | cb161e07
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\ReadMe v1.03.lnk
+Link Info: D:\Games\SpellForce\ReadMeV103.rtf |  |  | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.03
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Old: SpellForce v1.02
+File Tree: D:\Games\SpellForce\*.txt
+User Rights: Admin
+***  Installation Started 08/11/2025 12:22  ***
+Title: SpellForce Update v1.10 Installation
+Source: C:\Users\Admin\Downloads\SpellForce_Patch_v110.exe | 08-11-2025 | 12:21:40 | 28069691
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\ar.exe | 02-03-2004 | 18:27:04 | | 3198976 | 910ba558
+File Overwrite: D:\Games\SpellForce\ar2.exe | 02-13-2004 | 14:58:40 | | 36864 | 5b421c41
+File Overwrite: D:\Games\SpellForce\SpellForce.exe | 02-19-2004 | 12:28:16 | | 3939328 | e5ec7f11
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 02-17-2004 | 17:31:22 | | 36985971 | 1564c7f7
+File Overwrite: D:\Games\SpellForce\map\campaign\000_Greyfell.map | 02-03-2004 | 17:19:52 | | 239472 | 17df9f1e
+File Overwrite: D:\Games\SpellForce\map\campaign\001_liannon.map | 01-19-2004 | 15:26:06 | | 111365 | 340f67eb
+File Overwrite: D:\Games\SpellForce\map\campaign\002_eloni.map | 02-03-2004 | 17:19:54 | | 282322 | fe135444
+File Overwrite: D:\Games\SpellForce\map\campaign\003_leafshade.map | 02-03-2004 | 17:19:56 | | 289752 | d7993e73
+File Overwrite: D:\Games\SpellForce\map\campaign\004_the_shiel.map | 02-03-2004 | 17:19:58 | | 319666 | 312b6304
+File Overwrite: D:\Games\SpellForce\map\campaign\005_wildland_pass.map | 02-03-2004 | 17:20:00 | | 213341 | c6d2f124
+File Overwrite: D:\Games\SpellForce\map\campaign\006_icegate_marsh.map | 02-03-2004 | 17:20:02 | | 363403 | 115b3041
+File Overwrite: D:\Games\SpellForce\map\campaign\007_northern_windwalls.map | 02-03-2004 | 17:20:04 | | 396592 | 4e147cb5
+File Overwrite: D:\Games\SpellForce\map\campaign\008NP_stoneblade_mountain.map | 02-03-2004 | 17:20:10 | | 376541 | 196e000a
+File Overwrite: D:\Games\SpellForce\map\campaign\008_southern_windwalls.map | 02-03-2004 | 17:20:08 | | 453853 | e987bcec
+File Overwrite: D:\Games\SpellForce\map\campaign\009_greydusk_vale.map | 02-03-2004 | 17:20:14 | | 333481 | f7ff618b
+File Overwrite: D:\Games\SpellForce\map\campaign\012_howling_mounds.map | 02-03-2004 | 17:20:16 | | 211647 | 98ec8d29
+File Overwrite: D:\Games\SpellForce\map\campaign\013_whisper.map | 02-03-2004 | 17:20:20 | | 341215 | a9f0d137
+File Overwrite: D:\Games\SpellForce\map\campaign\014_the_godwall.map | 02-03-2004 | 17:20:26 | | 482267 | 492e26e3
+File Overwrite: D:\Games\SpellForce\map\campaign\016_mulandir.map | 02-03-2004 | 17:20:32 | | 342987 | 6dcc9135
+File Overwrite: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 02-03-2004 | 17:20:36 | | 347581 | 16b8dad7
+File Overwrite: D:\Games\SpellForce\map\campaign\021_southern_godmark.map | 02-03-2004 | 17:20:40 | | 427129 | 20545974
+File Overwrite: D:\Games\SpellForce\map\campaign\023_nightwhisper_dale.map | 02-03-2004 | 17:20:42 | | 259920 | 2b22ef0a
+File Overwrite: D:\Games\SpellForce\map\campaign\025_breathing_forest.map | 02-03-2004 | 17:20:48 | | 467454 | 66b21408
+File Overwrite: D:\Games\SpellForce\map\campaign\027_sharrowdale.map | 02-03-2004 | 17:20:52 | | 345309 | b2b56c95
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 02-19-2004 | 12:50:08 | | 476667 | d59a626d
+File Overwrite: D:\Games\SpellForce\pak\sf11.pak | 02-19-2004 | 12:50:08 | | 12320768 | 179b0066
+File Overwrite: D:\Games\SpellForce\pak\sf12.pak | 02-19-2004 | 12:50:10 | | 5275648 | 7c284ad
+File Copy: D:\Games\SpellForce\Changesv110.rtf | 02-04-2004 | 14:27:18 | | 32086 | 5bbce868
+File Copy: D:\Games\SpellForce\ReadMeV110.rtf | 02-05-2004 | 18:11:22 | | 41296 | 1df89d9
+File Overwrite: D:\Games\SpellForce\pak\sf13.pak | 02-19-2004 | 12:50:10 | | 81920 | 3ccb5c6e
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\ReadMe v1.10.lnk
+Link Info: D:\Games\SpellForce\ReadMeV110.rtf |  |  | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.10
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Old: SpellForce v1.03
+File Tree: D:\Games\SpellForce\*.txt
+User Rights: Admin
+***  Installation Started 08/11/2025 12:22  ***
+Title: SpellForce Update v1.10 to v1.11 Installation
+Source: C:\Users\Admin\Downloads\SpellForce_Patch_v110_to_v111.exe | 08-11-2025 | 12:21:42 | 9715475
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\Mss32.dll | 10-31-2003 | 14:14:14 | 3.0.0.0 | 349696 | 6c5812e3
+File Overwrite: D:\Games\SpellForce\SpellForce.exe | 02-27-2004 | 17:56:58 | | 4749824 | 2040bf41
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 02-26-2004 | 14:10:02 | | 39442356 | 188f39b8
+File Overwrite: D:\Games\SpellForce\pak\sf11.pak | 02-27-2004 | 17:59:44 | | 12324864 | 1eac3af
+File Copy: D:\Games\SpellForce\Changesv111.rtf | 03-03-2004 | 12:31:26 | | 35364 | f5076d16
+File Copy: D:\Games\SpellForce\ReadMeV111.rtf | 03-03-2004 | 12:31:16 | | 44448 | 6739e6c8
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\ReadMe v1.11.lnk
+Link Info: D:\Games\SpellForce\ReadMeV111.rtf |  |  | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.11
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Old: SpellForce v1.10
+File Tree: D:\Games\SpellForce\*.txt
+User Rights: Admin
+***  Installation Started 08/11/2025 12:22  ***
+Title: SpellForce Update v1.11 Installation
+Source: C:\Users\Admin\Downloads\SpellForce_Patch_v1_11.exe | 08-11-2025 | 12:21:44 | 30050837
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: 
+RegDB Root: 2
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: SpellForce - The Order of Dawn
+RegDB Name: TITLEBAR
+RegDB Root: 2
+RegDB Old: SpellForce - The Order of Dawn
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: WRONG_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Name: WRONG_CRC
+RegDB Root: 2
+RegDB Old: Integritätscheck fehlgeschlagen - bitte überprüfen Sie das System mit einer aktuellen Antivirensoftware.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Name: NO_DRIVE
+RegDB Root: 2
+RegDB Old: Es wurde kein CD/DVD-Laufwerk gefunden.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Name: NO_DISC
+RegDB Root: 2
+RegDB Old: Bitte legen Sie die Original-CD "SpellForce CD1" ein.
+RegDB Key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce\LocalStrings
+RegDB Val: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+RegDB Name: ADMIN_RIGHTS
+RegDB Root: 2
+RegDB Old: Der Benutzeraccount verfügt nicht über die notwendigen Administratorrechte.
+File Overwrite: D:\Games\SpellForce\binkw32.dll | 02-27-2004 | 17:05:42 | 1.5.21.0 | 350720 | 94c2e9c3
+File Overwrite: D:\Games\SpellForce\Mss32.dll | 02-27-2004 | 17:05:42 | 3.0.0.0 | 349696 | 6c5812e3
+File Overwrite: D:\Games\SpellForce\data\GameData.cff | 02-26-2004 | 14:10:02 | | 39442356 | 188f39b8
+File Overwrite: D:\Games\SpellForce\map\campaign\000_Greyfell.map | 02-03-2004 | 17:19:52 | | 239472 | 17df9f1e
+File Overwrite: D:\Games\SpellForce\map\campaign\001_liannon.map | 01-19-2004 | 15:26:06 | | 111365 | 340f67eb
+File Overwrite: D:\Games\SpellForce\map\campaign\002_eloni.map | 02-03-2004 | 17:19:54 | | 282322 | fe135444
+File Overwrite: D:\Games\SpellForce\map\campaign\003_leafshade.map | 02-03-2004 | 17:19:56 | | 289752 | d7993e73
+File Overwrite: D:\Games\SpellForce\map\campaign\004_the_shiel.map | 02-03-2004 | 17:19:58 | | 319666 | 312b6304
+File Overwrite: D:\Games\SpellForce\map\campaign\005_wildland_pass.map | 02-03-2004 | 17:20:00 | | 213341 | c6d2f124
+File Overwrite: D:\Games\SpellForce\map\campaign\006_icegate_marsh.map | 02-03-2004 | 17:20:02 | | 363403 | 115b3041
+File Overwrite: D:\Games\SpellForce\map\campaign\007_northern_windwalls.map | 02-03-2004 | 17:20:04 | | 396592 | 4e147cb5
+File Overwrite: D:\Games\SpellForce\map\campaign\008NP_stoneblade_mountain.map | 02-03-2004 | 17:20:10 | | 376541 | 196e000a
+File Overwrite: D:\Games\SpellForce\map\campaign\008_southern_windwalls.map | 02-03-2004 | 17:20:08 | | 453853 | e987bcec
+File Overwrite: D:\Games\SpellForce\map\campaign\009_greydusk_vale.map | 02-03-2004 | 17:20:14 | | 333481 | f7ff618b
+File Overwrite: D:\Games\SpellForce\map\campaign\012_howling_mounds.map | 02-03-2004 | 17:20:16 | | 211647 | 98ec8d29
+File Overwrite: D:\Games\SpellForce\map\campaign\013_whisper.map | 02-03-2004 | 17:20:20 | | 341215 | a9f0d137
+File Overwrite: D:\Games\SpellForce\map\campaign\014_the_godwall.map | 02-03-2004 | 17:20:26 | | 482267 | 492e26e3
+File Overwrite: D:\Games\SpellForce\map\campaign\016_mulandir.map | 02-03-2004 | 17:20:32 | | 342987 | 6dcc9135
+File Overwrite: D:\Games\SpellForce\map\campaign\018_farlorns_hope.map | 02-03-2004 | 17:20:36 | | 347581 | 16b8dad7
+File Overwrite: D:\Games\SpellForce\map\campaign\021_southern_godmark.map | 02-03-2004 | 17:20:40 | | 427129 | 20545974
+File Overwrite: D:\Games\SpellForce\map\campaign\023_nightwhisper_dale.map | 02-03-2004 | 17:20:42 | | 259920 | 2b22ef0a
+File Overwrite: D:\Games\SpellForce\map\campaign\025_breathing_forest.map | 02-03-2004 | 17:20:48 | | 467454 | 66b21408
+File Overwrite: D:\Games\SpellForce\map\campaign\027_sharrowdale.map | 02-03-2004 | 17:20:52 | | 345309 | b2b56c95
+File Overwrite: D:\Games\SpellForce\map\lan\Winterlight_Peak_Special.map | 03-08-2004 | 12:14:24 | | 476667 | d59a626d
+File Overwrite: D:\Games\SpellForce\pak\sf11.pak | 02-27-2004 | 17:59:44 | | 12324864 | 1eac3af
+File Overwrite: D:\Games\SpellForce\pak\sf12.pak | 03-08-2004 | 12:14:26 | | 5275648 | 7d3ec68b
+File Overwrite: D:\Games\SpellForce\ar.exe | 02-03-2004 | 18:27:04 | | 3198976 | 910ba558
+File Overwrite: D:\Games\SpellForce\ar2.exe | 02-13-2004 | 14:58:40 | | 36864 | 5b421c41
+File Overwrite: D:\Games\SpellForce\binkw32.dll | 10-31-2003 | 14:11:56 | 1.5.21.0 | 350720 | 94c2e9c3
+File Overwrite: D:\Games\SpellForce\dbghelp.dll | 12-20-2003 | 16:03:34 | 6.1.17.2 | 764928 | 2ac9c664
+File Overwrite: D:\Games\SpellForce\Mss32.dll | 10-31-2003 | 14:14:14 | 3.0.0.0 | 349696 | 6c5812e3
+File Overwrite: D:\Games\SpellForce\SpellForce.exe | 02-27-2004 | 17:56:58 | | 4749824 | 2040bf41
+File Overwrite: D:\Games\SpellForce\Changesv111.rtf | 03-03-2004 | 12:31:26 | | 35364 | f5076d16
+File Overwrite: D:\Games\SpellForce\ReadMeV111.rtf | 03-03-2004 | 12:31:16 | | 44448 | 6739e6c8
+File Overwrite: D:\Games\SpellForce\pak\sf13.pak | 03-08-2004 | 12:14:26 | | 81920 | 53d7163c
+Shell Link: C:\Users\Admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\JoWooD\Spellforce - The Order of Dawn\ReadMe v1.11.lnk
+Link Info: D:\Games\SpellForce\ReadMeV111.rtf |  |  | 0 | 1 | 0 | 
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\SpellForce
+RegDB Val: SpellForce v1.11
+RegDB Name: DisplayVersion
+RegDB Root: 2
+RegDB Old: SpellForce v1.11
+File Tree: D:\Games\SpellForce\*.txt
+User Rights: Admin
